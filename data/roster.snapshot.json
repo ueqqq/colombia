@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:03:39.080Z",
+  "updatedAt": "2026-11-30T18:06:20.822Z",
   "nation": "Cuba",
   "townCount": 22,
   "residentCount": 40,
@@ -49,15 +49,6 @@
       "residents": [
         {
           "username": "Xmantatwin"
-        }
-      ]
-    },
-    {
-      "name": "Concordia Villa",
-      "mayor": "qc_Paul",
-      "residents": [
-        {
-          "username": "qc_Paul"
         }
       ]
     },
@@ -117,13 +108,22 @@
     },
     {
       "name": "Havana",
+      "mayor": "qc_Paul",
+      "residents": [
+        {
+          "username": "qc_Paul"
+        },
+        {
+          "username": "AngryMarrow"
+        }
+      ]
+    },
+    {
+      "name": "Isla de Berlvelo",
       "mayor": "Grabekk",
       "residents": [
         {
           "username": "Grabekk"
-        },
-        {
-          "username": "AngryMarrow"
         }
       ]
     },
