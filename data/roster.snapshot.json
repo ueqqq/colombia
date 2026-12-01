@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T02:59:41.640Z",
+  "updatedAt": "2026-12-01T04:59:26.873Z",
   "nation": "Cuba",
   "townCount": 22,
-  "residentCount": 40,
+  "residentCount": 39,
   "towns": [
     {
       "name": "Berlavo del Mar",
@@ -160,9 +160,6 @@
         },
         {
           "username": "LeonKennedy01"
-        },
-        {
-          "username": "moose178"
         },
         {
           "username": "ProlwerJam"
