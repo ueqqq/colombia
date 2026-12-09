@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T15:54:56.555Z",
+  "updatedAt": "2026-12-09T01:35:02.158Z",
   "nation": "Cuba",
-  "townCount": 20,
-  "residentCount": 40,
+  "townCount": 21,
+  "residentCount": 41,
   "towns": [
     {
       "name": "Berlavo del Mar",
@@ -52,6 +52,15 @@
       "residents": [
         {
           "username": "Xmantatwin"
+        }
+      ]
+    },
+    {
+      "name": "Casas de Venezuela",
+      "mayor": "RahBabii",
+      "residents": [
+        {
+          "username": "RahBabii"
         }
       ]
     },
