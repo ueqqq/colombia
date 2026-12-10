@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T04:31:25.392Z",
+  "updatedAt": "2026-12-10T20:04:20.288Z",
   "nation": "Cuba",
-  "townCount": 19,
-  "residentCount": 36,
+  "townCount": 17,
+  "residentCount": 34,
   "towns": [
     {
       "name": "Berlavo del Mar",
@@ -43,15 +43,6 @@
       "residents": [
         {
           "username": "LukasKung"
-        }
-      ]
-    },
-    {
-      "name": "Canollia",
-      "mayor": "Xmantatwin",
-      "residents": [
-        {
-          "username": "Xmantatwin"
         }
       ]
     },
@@ -178,15 +169,6 @@
         },
         {
           "username": "blucknock_"
-        }
-      ]
-    },
-    {
-      "name": "Puerto Lempira",
-      "mayor": "pikagamer55",
-      "residents": [
-        {
-          "username": "pikagamer55"
         }
       ]
     },
