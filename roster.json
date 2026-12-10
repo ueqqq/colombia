@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T13:34:36.731Z",
+  "updatedAt": "2026-12-10T04:31:25.392Z",
   "nation": "Cuba",
-  "townCount": 21,
-  "residentCount": 41,
+  "townCount": 19,
+  "residentCount": 36,
   "towns": [
     {
       "name": "Berlavo del Mar",
@@ -88,15 +88,6 @@
       "residents": [
         {
           "username": "ThyCoolio"
-        }
-      ]
-    },
-    {
-      "name": "Esteli",
-      "mayor": "IcyStraw9509602",
-      "residents": [
-        {
-          "username": "IcyStraw9509602"
         }
       ]
     },
@@ -214,24 +205,6 @@
       "residents": [
         {
           "username": "Grabekk"
-        }
-      ]
-    },
-    {
-      "name": "Tegucigalpa",
-      "mayor": "Zaity1",
-      "residents": [
-        {
-          "username": "Zaity1"
-        },
-        {
-          "username": "Miris128"
-        },
-        {
-          "username": "DivineFX"
-        },
-        {
-          "username": "LUIS_EMHACIAS"
         }
       ]
     },
